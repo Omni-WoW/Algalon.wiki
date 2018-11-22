@@ -1,1 +1,7 @@
-Welcome to the Algalon wiki!
+
+Welcome to the Omni-WoW - Algalon wiki!
+
+* 
+*
+*
+*
