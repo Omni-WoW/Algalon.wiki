@@ -23,5 +23,4 @@ Please be considerate of what you call a bug, as we are limited on Developers fa
 
 Thank you for following these simple steps.
 
-Omni-WoW Staff
-Omni-WoW Test Team
+Omni-WoW Staff and Test Team
