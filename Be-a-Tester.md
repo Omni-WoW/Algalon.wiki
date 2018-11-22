@@ -22,4 +22,4 @@ Yes, you will be rewarded. We will reward all contributing Testers monthly. Rewa
 
 ## How to Join
 
-Please open a ticket ingame including your Discord Username (Username#9999) and that you want to join the Test Team. You will then later be contacted on Discord by the Head GM or Lead of the Test Team
+Please open a ticket ingame including your Discord Username (Username#9999) and that you want to join the Test Team. You will then later be contacted on Discord by the Head GM or Lead of the Test Team.
