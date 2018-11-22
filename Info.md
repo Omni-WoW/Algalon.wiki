@@ -1,0 +1,1 @@
+**Welcome to Algalon Realm's BugTracker**
